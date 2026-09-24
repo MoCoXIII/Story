@@ -104,6 +104,8 @@
                             - example: handshake hasn't connected yet, pulls back in shock
                     - meeting someone with immense aura of negative emotions
                         - gets overwhelmed by just being within line of sight
+                    - meets bun whose aura cannot be felt at all
+                        - is given a higher power (given by an angel.. to a promising flower)
             inherit:
                 name:
                     - Bake Mono (~Monster)
@@ -118,8 +120,10 @@
                         - maximum distance of keeping inheritance active
                         - maximum mass of applicable entities
                         - duration of effect
-                fate:
-                    - used as a tool by a big group
+                lore:
+                    - told by max to take control of planet and create the best robot army
+                    - robot as public strategist
+                    - is the main strategic weapon of his company
                     - carries tools to best use ability
                     example moves:
                         - low level: shield inherits relative position to caster
@@ -163,6 +167,7 @@
                             - loyalty: returns to owner after losing physical contact
                             - sharpness: sharpens itself over time with speed according to level of enchant
                             - flame: anything touched will start burning at the points of contact
+                    - enchants a mango to behave like a grenade ("my mango.. is to blow up.")
             ghost:
                 name:
                     - Queen Nara Sayo (means ~goodbye)
@@ -186,7 +191,7 @@
                     - overthrow attempt by enchanter
             token twins:
                 name:
-                    - Tama Gnocchi [m] (toke, big noodle) & Pana Gnocchi (bit)
+                    - Tama Gnocchi [m] (toke, big noodle) & Pana Gnocchi [f] (bit)
                 abilities:
                     - spends strength tokens on attack, defense & misc
                     - time based token limit:
@@ -277,6 +282,8 @@
                     - Mita Soro
                 abilities:
                     - can disassemble anything (even herself) into microscopic parts and rearrange them
+                lore:
+                    - hired as the ward hunter, to take prisoners from their cells and give them to the organization
             puppet:
                 name:
                     - Ito Ito
@@ -299,8 +306,40 @@
                         buildings exist, don't or are different
                         geography may even be different
                 lore:
-                        - is a hired mercenary
+                        - is a hired mercenary (hired by queen)
                         - signature quote "today, we have a list: ..."
+            agent:
+                name:
+                abilities:
+                lore:
+                    - starts at home, notices suspicious suit people on the streets more frequently
+                    - once a group of cars escorting a truck passes by his street, he follows them to one of their bases
+                    - finds out that they unload humans into their factories but never sees any leaving -> must be something bad going down inside
+                    - infiltrates facilities of this organization
+                    - finds out about the organization planning to bury whole towns to erase them
+                    - suit people are people of the organization
+                    - goes inside one building, where one single suit is watching over the deadly extraction process from behind a window
+                    - to kill this evil suit, he puts him into a headlock, tries to break his neck but fails, then smashes his head into a table leg, pulverizing it
+                    - outside, the suits have equipped large weapons
+                    - leaves through back entrance, meets royal police outside on the street
+                    - heavily armed suits around the corner, looking around
+                    - once they spot each other, they have a shootout and agent gets hit a bit
+                    - flee in police car, go to hospital
+                    - laying, healing in hospital, talking with psychologist
+                    - then is in witness protection, to live near a little slum village at a beach near the forest
+                    - finds a large gun in the bushes, crouches down to get it, hears steps, hides, "WHO ARE YOU", another shootout, agent wins
+                    - finds out they're gathering all of the humans for magic energy and transport the energy to a central facility, killing the humans
+                    - wants to find this main building where the boss might be and take down the boss
+            robot:
+                name:
+                abilities:
+                lore:
+                    - is main boss of robot army organization (public figure secretly in service of inherit)
+                    - creates robot army to erase all humans competing for the throne
+                    (hates humans & the throne game)
+                    - lets inherit inject machines with powers extracted from random people
+                    - to create ultimate robot to take down queen
+                    - & robot army to erase rest of humanity
 
     intermission:
         # skipped for now
