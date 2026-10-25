@@ -335,6 +335,28 @@
                     - lets inherit inject machines with powers extracted from random people
                     - to create ultimate robot to take down queen
                     - & robot army to erase rest of humanity
+            phaze:
+                name:
+                    - Zee Rouh
+                abilities:
+                    - can skip some steps ("I'll skip that step")
+            canin:
+                - looks like a dog
+                abilities:
+                    - most intelligent/wise being on the planet
+                    - can summon any amount of anything
+                    - invincible (cannot lose)
+                lore:
+                    - can be any dog roaming the streets, so all dogs are considered possibly holy
+                        - similar status to vladimir lenin but canin has magical powers so his communism works with less issues
+                    - changes behavior unpredictably when changing dog form (same visual, same behavior)
+                    - says "ouwn." instead of "our own." when giving goods to the community
+            larp:
+                abilities:
+                    - can larp to be almost just like any character
+                        - character must exist in nearby peoples minds
+                            (not in the larpers mind, must be a character someone physically nearby knows,
+                            be that someone they know or a fictional character they invented or heard of, ...)
             
             creatures:
                 - ban plays as scps (096, 173)
