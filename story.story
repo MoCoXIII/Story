@@ -638,10 +638,13 @@ The unlucky Skizzo gets laid down in the back of the van, though gently. He won'
 ^^h4; »You can't leave without me though.«;
 ^^span;
 »I forgot you could do that. Now get away from my ear, we're leaving.«
+The van backs up and drives into the road, speeding away from the scene as quickly as is not suspicious, no, not suspicious at all. On top of a bridge across the road in front of them, a figure stands, leaning on the railing.
 ^^h3;
 »Today, we have a list.«
 ^^span;
-»He doesn't use his gift. The man will be missed. But he will survive, he will be fine.«
-
 »Umm.. big noodle?« »What's wrong? He dead?« »No.. he gone.« »He what?« »He gone.« »You know we're not gonna get paid if we don't deliver him intact, right?« »I know that.« »Then go find him.« »How am I supposed to do <bold>that</bold>?« »I dunno, do your thing I guess.« »And my thing says he gone.« »Yours does? Mine says he's fine. He's gotta be somewhere.« »If yours says he's fine, ask it where he's at.« »Alright, but this might cost me, so take over driving for me. He can't be far, we'll just catch up to him.« »I'd actually prefer if we stopped when you run low on tokens.« »Alright, I'll stop here.« »Now <bold>you</bold> find him.« »Give me a minute. I got six of my ten tokens left for today, so I can only do this once.« »It only takes one per direction, right? You'll be fine. And in case you do it twice, we still got the bag.«
 Tama, jokingly called big noodle, touches his forehead with three fingers. Each finger will retrieve the target coordinates, one at a time. Still, he faints.
+
+»I let him learn to use his gift. The man will be missed. But he will survive, he will be fine.« »Well isn't that nice of you. When do you plan on returning him home?« »When it is safe for him to go.« »And when would that be?« »When he returns by himself.«
+Disbelief. In disbelief, the queen looks at Isek. »And.. that is possible?« »You can be the best at something while not being the only one to do that thing. I'm still better at my thing.« »So no one else you captured will just escape one day?« »Some might, but I don't believe they'll ever want to. You don't know my world.« »My dear Marh, please teach Mr. Comp here not to disrespect his elders.« His face turns to an expression of terror as he realizes how he was talking to the queen. Out of habit, he thinks, he did it out of habit, in his worlds, he is the boss.
+Sitting in a wheelchair next to the throne, the adopted daughter of queen Sayo, Marh. »Kneel.« Comp does so. Not willingly, but who couldn't. »Isek Comp, you may not disobey mother.« »I shall not.« Comp shakes a little, displeased by the temporary restrictions on his freedom. Still, he does not dare to look up. »I intend on staying true to your orders, as long as I serve you.« »Setting a deadline, are we? Well fine. I don't plan on letting you go anyways, you're just too valuable.«
