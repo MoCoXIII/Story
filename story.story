@@ -176,11 +176,26 @@ VERDONNERT;
 <br>»Verzeihung.«
 Damit ist er so plötzlich verschwunden, wie er aufgetaucht ist. Ein leises Zischen hallt nach. In der Wolke, direkt über ihm, ist nun ein Loch.;
 
+^^div;;-nest [
+^^div;
+;
+-nest [
 ^^h2;
-next;
+next
+^^span;
+Auf einer anderen Welt
+];
 -clink 1_;
-back;
+;
+-nest [
+^^h2;
+back
+^^span;
+Ben
+];
 -clink b0;
+];
+-style "display: grid; grid-template-columns: 1fr 1fr; gap: 5px;";
 
 ´´b0;
 ^^h2;
@@ -632,9 +647,9 @@ Es klingelt an der Tür. »A package for Mr. Fren.« »Yeah, that's me. Thanks.�
 Speaking of dizzy, ... where.. is the... light going?\\n;
 ^^spoiler; Warning: slight profanity ahead.;
 ^^span;
-\\n»He's out cold.« »You sure?« »Pretty sure. The laced package that guy sold us wouldn't have had any effect on him if it didn't work as intended.« »Aight. Let's get him to the van before anyone sees us. I'm still taking whatever he just put into the oven tho. Don't want the house burning down to cause any unwanted attention, right?« »You do you. All that matters is that we get paid, might as well take some souvenirs while we're at it.«
+\\n<i>Deep voice.</i> »He's out cold.« <i>Less deep voice.</i> »You sure?« <i>Back.</i> »Pretty sure. The laced package that guy sold us wouldn't have had any effect on him if it didn't work as intended.« »Aight. Let's get him to the van before anyone sees us. I'm still taking whatever he just put into the oven tho. Don't want the house burning down to cause any unwanted attention, right?« »You do you. All that matters is that we get paid, might as well take some souvenirs while we're at it.«
 The unlucky Skizzo gets laid down in the back of the van, though gently. He won't get to enjoy his dinner today.
-»Ritsu, swing your ass over here already!« »I got the message, but don't stress me, big noodle.« »I'm leaving without you if you don't finish whatever you're doing in there!«;
+<i>Deep voice again.</i> »Ritsu, swing your ass over here already!« »I got the message, but don't stress me, big noodle.« »I'm leaving without you if you don't finish whatever you're doing in there!«;
 ^^h4; »You can't leave without me though.«;
 ^^span;
 »I forgot you could do that. Now get away from my ear, we're leaving.«
@@ -645,13 +660,58 @@ The van backs up and drives into the road, speeding away from the scene as quick
 »Umm.. big noodle?« »What's wrong? He dead?« »No.. he gone.« »He what?« »He gone.« »You know we're not gonna get paid if we don't deliver him intact, right?« »I know that.« »Then go find him.« »How am I supposed to do <bold>that</bold>?« »I dunno, do your thing I guess.« »And my thing says he gone.« »Yours does? Mine says he's fine. He's gotta be somewhere.« »If yours says he's fine, ask it where he's at.« »Alright, but this might cost me, so take over driving for me. He can't be far, we'll just catch up to him.« »I'd actually prefer if we stopped when you run low on tokens.« »Alright, I'll stop here.« »Now <bold>you</bold> find him.« »Give me a minute. I got six of my ten tokens left for today, so I can only do this once.« »It only takes one per direction, right? You'll be fine. And in case you do it twice, we still got the bag.«
 Tama, jokingly called big noodle, touches his forehead with three fingers. Each finger will retrieve the target coordinates, one at a time. Still, he faints.
 
-»I let him learn to use his gift. The man will be missed. But he will survive, he will be fine.« »Well isn't that nice of you. When do you plan on returning him home?« »When it is safe for him to go.« »And when would that be?« »When he returns by himself.«
+<i>Deep voice, but different, and more raspy.</i> »I let him learn to use his gift. The man will be missed. But he will survive, he will be fine.« <i>Female voice, but still deep.</i> »Well isn't that nice of you. When do you plan on returning him home?« »When it is safe for him to go.« »And when would that be?« »When he returns by himself.«
 Disbelief. In disbelief, the queen looks at Isek. »And.. that is possible?« »You can be the best at something while not being the only one to do that thing. I'm still better at my thing.« »So no one else you captured will just escape one day?« »Some might, but I don't believe they'll ever want to. You don't know my world.« »My dear Marh, please teach Mr. Comp here not to disrespect his elders.« His face turns to an expression of terror as he realizes how he was talking to the queen. Out of habit, he thinks, he did it out of habit, in his worlds, he is the boss.
 Sitting in a wheelchair next to the throne, the adopted daughter of queen Sayo, Marh. »Kneel.« Comp does so. Not willingly, but who couldn't. »Isek Comp, you may not disobey mother.« »I shall not.« Comp shakes a little, displeased by the temporary restrictions on his freedom. Still, he does not dare to look up. »I intend on staying true to your orders, as long as I serve you.« »Setting a deadline, are we? Well fine. I don't plan on letting you go anyways, you're just too valuable.«
 
-»Tama? You good?« »Does he look like he's good?« »Nah.« Hold up.. <i>thousand yard stare</i>. Ritsu appears behind the intruder in the van, but he appears to be all alone there. »What. Huh. Are you like me? Aren't we supposed to be unique?« The voice now seems to originate from inside him. »I am unique.« »WHAAAAAAAAAAAAAAAA-« »We're in completely different leagues, and I don't plan to let you lay a finger on me just for taking that guy from you. He has way too much potential for where you were about to bring him.« »How would you know where we'd take him?« »Don't you have bigger things to worry about right now? Like your colleague? Isn't his sister gonna be pissed if he goes sick because of the mission you brought him into?« »<b>HOW</B> do you know even <b>THAT</b>?!« »Worry about him first. I'm leaving.« »Are you though?« ... <i>Well, I have no way to check. I didn't sense him while he was talking to me either. Scary.</i> - That's what he is thinking in this moment. But with the motivation of keeping a good relation to the Gnocchis, he grabs the token box and returns to the front seats.
-<i>Eat up, toke.</i> As he plants the box onto Tamas hand, Tama wakes up again. »Ah hell nah.« »That's your honest reaction to me saving you from sleeping till midnight? Really now?« »It's not that. It's the guy.« »Yeah, some guy was here just now, joking around to me.« »That's not the guy I mean, though if you didn't catch him while he was here then I guess he's the only one who could have made our target disappear.« »Yeah he did mention something about that, something something out of my league, something something too valuable for where we'd take him.« »Man, shit. I would say ›at least I know our targets current location‹, but that's no use if we can't get there, right?« »Tf you mean if we can't get there? You know me. I can go anywhere, no?« »Not where the guy that talked to you was though, huh?« »Oh. Hm. Yeah. I didn't sense him here either, but he was talking kind of like from inside me.« »And you know why?« »No, but you're about to tell me.« »At least you can pick up on that. Remember how I had 6 tokens left before I passed out?« »Yeah, but you only used 3 fingers. One for each spacial dimension he is offset to us in.« »Yeah, if he would have been in front of us it only would have used up one token, as the other axes would be 0.« »But even if he was not infront, the max should be 3 tokens, no? Because we ain't got more than 3 dimensions to work with.« »Yeah, <b>we</b> don't.« »What's that supposed to mean?« »The coordinates I saw..«
+»Tama? You good?« »Does he look like he's good?« »Nah.« Hold up, that raspy voice.. <i>thousand yard stare</i>. Ritsu appears behind the intruder in the van, but he appears just to be there all alone. »What? Huh? Voice throwing? Hidden presence? No, you can't have multiple. Did you just move away quickly? Are you like me? Impossible. Aren't we supposed to be unique?« The voice now seems to originate from inside him. »I am unique.« »WHAAAAAAAAAAAAAAAA-« »We're in completely different leagues, and I don't plan to let you lay a finger on me just for taking that guy from you. He has way too much potential for where you were about to bring him.« »How would you know where we'd take him?« »Don't you have bigger things to worry about right now? Like your colleague? Isn't his sister gonna be pissed if he goes sick because of the mission you brought him into?« »<b>HOW</B> do you know even <b>THAT</b>?!« »Worry about him first. I'm leaving.« »Are you though?« ... <i>Well, I have no way to check. I didn't sense him while he was talking to me either. Scary.</i> - That's what he is thinking in this moment. But with the motivation of keeping a good relation to the Gnocchis, he grabs the token box and returns to the front seats.
+<i>Eat up, toke.</i> As he plants the box onto Tamas hand, Tama wakes up again. »Ah hell nah.« »That's your honest reaction to me saving you from sleeping till midnight? Really now?« »It's not that. It's the guy.« »Yeah, some guy was here just now, joking around to me.« »That's not the guy I mean, though if you didn't catch him while he was here then I guess he's the only one who could have made our target disappear.« »Yeah he did mention something about that, something something out of my league, something something too valuable for where we'd take him.« »Man, shit. I would say ›at least I know our targets current location‹, but that's no use if we can't get there, right?« »What you mean ›if we can't get there‹? You know me. I can go anywhere, no?« »Not where the guy that talked to you was though, huh?« »Oh. Hm. Yeah. I didn't sense him here either, but he was talking kind of like from inside me.« »And you know why?« »No, but you're about to tell me.« »At least you can pick up on that. Remember how I had 6 tokens left before I passed out?« »Yeah, but you only used 3 fingers. One for each spacial dimension he is offset to us in.« »Yeah, if he would have been in front of us it only would have used up one token, as the other axes would be 0.« »But even if he was not infront, the max should be 3 tokens, no? Because we ain't got more than 3 dimensions to work with.« »Yeah, <b><i>we</i></b> don't.« »What's that supposed to mean?« »The coordinates I saw..«
 ^^h3;»..each had a complex part.«
 ^^span;
-»You don't say. That's honestly impressive. Just thinking about all of the worlds that you would be able to visit if you were to travel freely in extra dimensions. Must be so fun.« »Yeah, almost as fun as trying to get a replacement so the boss doesn't behead us on sight.« »Hey, I was being serious for once, don't you dare remind me of that fool while I'm daydreaming.« »Like I care. You can be relieved that I didn't make you start breathing manually.« »Ok, no, that's too far. You're dragging innocent people into this.«
-»Lucky me, the replacement victim is right here.« »You mean that guy on the side of the road?« »Yeah, the one who's all alone and shit?« »Fine, he'll have to suffice.« Tama, now with a fully replenished stock of his 10 daily tokens, swipes his index finger along his thumb, pointing towards the guy on the side of the street. »Sleep.« There are no cameras nearby. Traffic on larger roads isn't being monitored as harshly as the small alleyways are, it's just less dangerous there, as you can't leave your fully automatic vehicle while on the open road without sending off an emergency call, which will be expensive if misused. Getting an old or jailbroken car, and then even one with physical controls to drive yourself, that's rare. But with the line of work these two are in, of course they want to stay off the grid. This move doen't require opening a door of the car though, they just keep driving while Ritsu hops out and back in without using the doors, his typical way of moving around. »Snatched him.« Tama glances into the back of the van through the rearview mirror. »Good, good. Only we could pull off such a smooth drive-by disappearance, only me tranquilizing and you lil Quant hopping all over the place.« »Very nice of you, eh?« »You go restrain him in case he wakes up before we arrive at the compound.«
+»You don't say. What would that even look like? You reckon there are other worlds wherever he can go? Must be so fun.« »Sure, almost as fun as trying to get a replacement so the boss doesn't behead us on sight.« »Hey, I was being serious for once, don't you dare remind me of that fool while I'm daydreaming.« »Like I care. You can be relieved that I didn't make you start breathing manually.« »Ok, no, that's too far. You're dragging innocent people into this.«
+»Talking of innocent people, lucky me, the replacement victim is right here.« »You mean that guy on the side of the road?« »Yeah, sadly I can't just deliver you instead, so the one all alone over there has to be enough.« »Fine, he'll have to suffice.« Tama, now with a fully replenished stock of his 10 daily tokens, swipes his index finger along his thumb, pointing towards the guy on the side of the street. »Sleep.« There are no cameras nearby. Traffic on larger roads isn't being monitored as harshly as the small alleyways are, it's just less dangerous there, as you can't leave your fully automatic vehicle while on the open road without sending off an emergency call, which will be expensive if misused. Getting an old or jailbroken car, and then even one with physical controls to drive yourself, that's rare. But with the line of work these two are in, of course they want to stay off the grid. This move doen't require opening a door of the car though, they just start driving normally again while Ritsu hops out and back in without using the doors, his typical way of moving around. »Snatched him.« Tama glances into the back of the van through the rearview mirror. »Good, good. Only we could pull off such a smooth drive-by disappearance, only me tranquilizing and you lil Quant hopping all over the place.« »Very nice of you, eh?« »You go restrain him in case he wakes up before we arrive at the compound.«
+
+^^div;;-nest [
+^^div;
+;
+-nest [
+^^h2;
+next
+^^span;
+at the compound
+];
+-clink 1a_;
+;
+-nest [
+^^h2;
+back
+^^span;
+why me (followed by at the compound)
+];
+-clink 1a_a;
+];
+-style "display: grid; grid-template-columns: 1fr 1fr; gap: 5px;";
+
+´´1a_a;
++agent backstory+
+^^h2;
+why me
+^^span;
+Another day on this forsaken planet. Another day, another day where nothing happens. I walk to work, to the ruling palace. Show ID to the guard, who is a different random medieval or fantasy knight every day. I would rather have a special feature as wonky as his instead of none at all in this society. But I go in. Avoid the throne room. Nothing good ever happens there. Enter the kitchen, do what the chef tells me to do around there. Act like I'm not the most useless one there. Every time the other assistant keeps enchanting the food that would already be good without him, I get reminded of my lacking abilities. Cleaning dishes? Done by the guy who has both hydrophilia and lipophilia on demand, like an infinite soap bar. I'm just saying, but it seems like there are really people with any random ability you could make up on the spot. Then how come I be the only one with none? I've never heard of someone with no special ability on this planet, and even the travelers that came here from others miraculously gained one. <b>THEN HOW COME I NOT? I was born here!</b> I just get to stack plates, drive around a cart with them. Dirty ones to the cleaner, clean ones to their respective spot. But the worst part hasn't even come yet. For some unexplainable reason, I really don't get why, the queen wants me, <b>yes, me, personally</b>, to bring her the finished food. Like I'm her favorite pet, insufferable she is, I tell you. Always with that ›everything will go my way‹ attitude and that ›no, it definitly will‹ daughter. They don't tell me that directly, but I get the feeling that they see me as subhuman. ›someone with nothing everyone else doesn't have‹, they probably think, I can guess that much from the way they look down on me. I actually didn't have a grudge against the two of them to begin with, but once I met them in person, I could immediately tell what kind of people they are. Not fun to be around, that's for sure. It's not like I'm the only one they look down on, they do that to everyone, even the top brass has to suffer their toxicity, but it feels like here, at the bottom of the hierarchy, they-
+»<b>FOOD'S READY</b>, go deliver it while it's hot, fave for none.« ..enjoy torturing us even more. ›Fave for none‹? Like I said, I'm being treated like her favorite pet, even though there is absolutely no reason to it. But alright, at least I get paid to work here. Being jobless would be even worse, I guess. Take the cart with the food, roll to the throne room door. Roll through after a guard opens it for me. There is always a guest inside, I don't think I've ever seen this room empty. This time, a tall guy dressed completely in black stands in the middle of the room, hands in his pockets. »So it's saving someone from those freaks again?« I can't help but overhear the conversation every time I bring food. These are usually never anything you actually want to hear more about though. »Better alive than dead, right?« I want to keep this short, so I pull up to directly next to the queen. »May I keep him if he's promising again?« I remove the covers from the plates and leave the cart next to the throne. »Sure, but tell me what you did with him exactly when you're done.« Time to leave, as quickly as possible. »I'll look for a camping spot until tomorrow morning.« »Actually, I recommend you wait for them on the thin red bridge, directly above the second lane.« I'm almost at the door. »To jump down and then catch and haunt as usual?« Finally, outside again. »<b>YO FAVE</b>, here's the tray for the girl. Get that to her spot too.« <i>Sigh.</i> I grab the tray and enter the throne room again. »And that would be?« I turn to the left of the entrance door, where a special table stands. »Mention the sister of the big guy to the more active one, that'll leave him dazzled for sure, maybe even cause a stir between the boys.« I place the tray onto the table. »I'll consider it.« I take a step back, then turn towards the door again. I take a glance at the guest, but he's gone. Top brass, must be. »Come.« A slight breeze from outside the door. I walk through it, and as I look behind as the guards closes it shut again, I catch a glimpse of the table, along with the food I just brought, all the way up the hall, in front of the queens daughter. The door shuts completely, and I go back to the kitchen.
+
+Another day on this forsaken planet. Another day, another day where nothing happens. I leave my apartment. I walk to work, to the ruling palace. First corner. Main street. Glance left, long red bridge over the four lane street. I rarely see anyone crossing it. But today, someone's standing on top, watching traffic. I just don't get those people. It's all automated, why bother to watch it. Turn right. Keep walking, I don't get paid for staying home and watching traffic all day either. I keep walking along to the rhythm of the music from my headphones. ›listen, what I say, listen, what I say, listen, what I say.‹ House isn't that deep with the lyrics, most of the time. But I can step along to the beat, I somehow manage.
+I wonder where I'll go in the future.
+^^1a;
+
+´´1a_;
++transition to 1a / summary of everything 1a_..+
+^^1a;
+
+´´1a;
+^^h2;
+at the compound
+^^span;
+...
+
+
